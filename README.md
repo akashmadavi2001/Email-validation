@@ -1,3 +1,17 @@
-# Email-validation
-https://akashmadavi2001.github.io/Email-validation/
-https://github.com/user-attachments/assets/9356ba46-49a4-40fb-aaf0-44bfeb29bb0a
+# Email Validation
+
+A simple and responsive **Email Validation** web application that allows users to check whether an email address is valid through an easy-to-use interface.
+
+## Live Demo
+[Click here to view Email Validation](https://akashmadavi2001.github.io/Email-validation/)
+
+## Features
+- Validate email addresses.
+- Simple and user-friendly interface.
+- Clean and responsive design.
+- Easy email input and validation.
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
